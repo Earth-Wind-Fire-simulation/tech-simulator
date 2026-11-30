@@ -551,26 +551,40 @@
 
     footer p { margin: 0; }
 
-    @media (max-width: 760px) {
-      .wrap { width: min(100% - 2rem, 560px); }
+    @media (max-width: 980px) {
       .topbar-inner {
         min-height: 68px;
         flex-wrap: wrap;
         gap: 0.75rem;
         padding-block: 0.75rem;
       }
-      .brand-group { width: 100%; justify-content: space-between; gap: 0.75rem; }
-      .brand-logo { width: 110px; }
+      .brand-group { width: 100%; }
       .partner-logos {
-        flex: 1;
-        min-width: 0;
-        justify-content: flex-start;
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+      nav {
+        width: 100%;
+        justify-content: flex-end;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 2rem, 560px); }
+      .topbar-inner {
+        gap: 0.65rem;
+      }
+      .brand-group { gap: 0.75rem; }
+      .partner-logos {
+        justify-content: center;
         gap: 0.5rem;
-        overflow-x: auto;
-        scrollbar-width: thin;
+      }
+      .brand-logo {
+        width: 110px;
       }
       .partner-logos img { max-width: 2.75rem; height: 1.5rem; }
-      nav { flex-wrap: wrap; gap: 0.4rem; font-size: 0.8rem; }
+      nav { justify-content: flex-start; flex-wrap: wrap; gap: 0.4rem; font-size: 0.8rem; }
       nav a { padding: 0.35rem 0.5rem; }
       .hero-grid {
         min-height: 0;
@@ -610,23 +624,16 @@
   <a class="skip-link" href="#inhoud">Ga naar de inhoud</a>
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <div class="brand-group">
-        <a href="#boven" aria-label="EWF Tech Simulator, naar boven">
-          <img
-            class="brand-logo"
-            src="img/logos/ewf-lab-logo.jpg"
-            alt="EWF-Lab: Earth, Wind and Fire"
-            width="245"
-            height="84">
-        </a>
+      <div class="brand-group">   
         <div class="partner-logos" aria-label="Samenwerkingspartners">
+          <img src="img/logos/windesheim-logo-png-transparent.png" alt="Windesheim" title="Windesheim">
+          <img class="brand-logo" src="img/logos/ewf-lab-logo.jpg" alt="EWF-Lab: Earth, Wind and Fire">
           <img src="img/logos/abt-quake.svg" alt="ABT" title="ABT">
           <img src="img/logos/bam-logo-mobile_0.png" alt="BAM" title="BAM">
           <img src="img/logos/Halmos.png" alt="Halmos" title="Halmos">
           <img src="img/logos/haskoning-logo.svg" alt="Haskoning" title="Haskoning">
           <img src="img/logos/Saint-Gobain%20logo.jpg" alt="Saint-Gobain" title="Saint-Gobain">
           <img src="img/logos/TKI-Urban-energy.png" alt="TKI Urban Energy" title="TKI Urban Energy">
-          <img src="img/logos/windesheim-logo-png-transparent.png" alt="Windesheim" title="Windesheim">
         </div>
       </div>
       <nav aria-label="Hoofdnavigatie">
@@ -788,8 +795,7 @@
 
     <aside class="wrap project-note" aria-label="Over EWF-Tech">
       <p>
-        De EWF Tech Simulator is onderdeel van EWF-Tech: praktijkgericht onderzoek
-        naar het verder ontwikkelen en onderbouwen van het EWF-concept voor renovatie.
+        De EWF Tech Simulator is ontwikkeld als onderdeel van het project EWF-Tech: praktijkgericht onderzoek naar het verder ontwikkelen en onderbouwen van het EWF-concept voor renovatie. Hierin werkte Windesheim samen met <strong>Haskoning, Halmos, Quake/ABT, BAM, Stichting EWF-Lab, Saint-Gobain</strong>. Dit onderzoek werd mede-gefinancierd door: <strong>TKI Urban Energy</strong>.
       </p>
       <div class="project-links">
         <a class="button project-link" href="https://www.windesheim.nl/onderzoek/onderzoeksprojecten/energietransitie/ewf-tech" target="_blank" rel="noopener noreferrer">
@@ -807,7 +813,7 @@
   <footer>
     <div class="wrap footer-inner">
       <p>Earth, Wind &amp; Fire Tech Simulator</p>
-      <p>Open source · Rhino 9 &amp; Grasshopper</p>
+      <p>Open source · Rhino 8, 9 &amp; Grasshopper</p>
     </div>
   </footer>
 </body>
